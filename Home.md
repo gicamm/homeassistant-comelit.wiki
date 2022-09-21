@@ -45,6 +45,9 @@ HSrv/SERIAL/tx/localClient-XXXX
 - Scan for a new hub device
 - Copy the serial
 
+![app](https://user-images.githubusercontent.com/1204975/191560728-dda63f2a-1703-41c7-b4cd-2f5df02b5c23.png)
+
+
 ### Supported features
 - Lights
 - Shutters
