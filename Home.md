@@ -29,17 +29,6 @@ comelit:
 
 ```
 ### How to find the hub serial?
-#### MQTT Mosquitto Client
-Execute the mosquitto client and look at the output
-```bash
-mosquitto_sub -v -h 192.168.188.21 -u hsrv-user -P sf1nE9bjPc -t 'HSrv/{SERIAL}/rx/localClient-XXXX' -p 1883 -i 654321
-```
-
-It prints the full topic name, like below:
-```
-HSrv/SERIAL/tx/localClient-XXXX
-```
-
 #### Comelit app
 - Open the Comelit app
 - Scan for a new hub device
