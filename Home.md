@@ -57,7 +57,7 @@ A scene can be useful for exporting some VIP features (such as open the door) wh
 cannot be fully reachable through the Hub.  
 
 ### Lovelace example
-Below is an example with lovelace:
+Below is an example of lovelace:
 
 ```yaml
 - type: entities
@@ -104,3 +104,23 @@ Below is an example with lovelace:
     name: Garage
 
 ```
+
+### Open the door (Comelit VIP)
+Opening the door requires creating a scenario from the simple prog.
+First, you need to create the new scenario 'opendoor'. The scenario activates the relay (onboard of the external VIP unit)
+
+![scenario](https://user-images.githubusercontent.com/1204975/218319729-a5cdbee8-76de-43d9-898c-abd98b91ec92.png)
+
+Then, the comelit integration will automatically discover the new entity 'scene.comelit_opendoor'
+Below is an example, in lovelace, for calling the service
+```
+  - type: button
+    icon: mdi:door
+    name: Door
+    tap_action:
+      action: call-service  
+      service: scene.turn_on
+      service_data:
+        entity_id: scene.comelit_opendoor
+```
+
