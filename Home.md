@@ -105,7 +105,8 @@ Below is an example of lovelace:
 
 ```
 
-### Open the door (Comelit VIP)
+### Comelit VIP
+#### Open the door
 Opening the door requires creating a scenario from the simple prog.
 First, you need to create the new scenario 'opendoor'. The scenario activates the relay (onboard of the external VIP unit)
 
