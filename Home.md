@@ -81,14 +81,26 @@ Below is an example of lovelace:
     name: Door lock
     icon: mdi:key
 
+# switch
+  - entity: switch.comelit_switch1
+    name: Switch1
+    
 # clima
-  - entity: switch.comelit_switch_clima
-    name: Clima
+  - entity: climate.comelit_bathroom
+    name: Bathroom
+  - entity: climate.comelit_living
+    name: Living
 
 # humidity
   - entity: sensor.comelit_humidity_bathroom
     name: Bathroom
   - entity: sensor.comelit_humidity_living
+    name: Living
+    
+# temperature
+  - entity: sensor.comelit_temperature_bathroom
+    name: Bathroom
+  - entity: sensor.comelit_temperature_living
     name: Living
 
 # shutters
