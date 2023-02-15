@@ -32,7 +32,7 @@ comelit:
 #### Comelit app
 - Open the Comelit app
 - Scan for a new hub device
-- Copy the serial
+- Copy the serial (remove all non-numeric characters, i.e. 'hsrv-0123456789' -> '0123456789' )
 
 ![app](https://user-images.githubusercontent.com/1204975/191560728-dda63f2a-1703-41c7-b4cd-2f5df02b5c23.png)
 
