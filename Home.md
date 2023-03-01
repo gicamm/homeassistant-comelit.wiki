@@ -1,12 +1,11 @@
 # Comelit SimpleHome/Vedo integration for Home Assistant
 
-With Comelit SimpleHome/Vedo integration, you can connect your Home Assistant instance to Comelit Simple Home and Vedo systems. 
+Comelit SimpleHome/Vedo integration lets you connect your Home Assistant instance to Comelit Simple Home and Vedo systems. 
 
 ### Installation
 
-Copy this folder to `<config_dir>/custom_components/comelit/`.
-
-Add the following to your `configuration.yaml` file:
+- Install using [HACS](https://hacs.xyz) (Or copy the contents of `custom_components/comelit/` to `<your config dir>/custom_components/comelit/`.)
+- Add the following to your `<your config dir>/configuration.yaml` file:
 
 ```yaml
 # Comelit Hub/Vedo
@@ -28,6 +27,8 @@ comelit:
     scan_interval: 30
 
 ```
+- Restart Home Assistant
+
 ### How to find the hub serial?
 #### Comelit app
 - Open the Comelit app
@@ -53,7 +54,7 @@ It allows presence-based lights, scenes, and so on.
 
 #### Comelit scenario
 The integration supports the comelit scenario. It exports the scenario as a scene. 
-A scene can be useful for exporting some VIP features (such as open the door) which, otherwise, 
+A scene can be useful for exporting some VIP features (such as opening the door) which, otherwise, 
 cannot be fully reachable through the Hub.  
 
 ### Lovelace example
