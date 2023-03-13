@@ -1,10 +1,11 @@
 # Comelit SimpleHome/Vedo integration for Home Assistant
 
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=gicamm&repository=homeassistant-comelit&category=integration)
+
 Comelit SimpleHome/Vedo integration lets you connect your Home Assistant instance to Comelit Simple Home and Vedo systems. 
 
 ### Installation
-
-- Install using [HACS](https://hacs.xyz) (Or copy the contents of `custom_components/comelit/` to `<your config dir>/custom_components/comelit/`.)
+- Install using [HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=gicamm&repository=homeassistant-comelit&category=integration) (Or copy the contents of `custom_components/comelit/` to `<your config dir>/custom_components/comelit/`.)
 - Add the following to your `<your config dir>/configuration.yaml` file:
 
 ```yaml
