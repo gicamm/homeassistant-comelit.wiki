@@ -32,8 +32,10 @@ comelit:
     port: 80
     password: 'VEDO PASSWORD'
     scan_interval: 30
+    binary_sensors: disable
 
 ```
+**NOTE:** Comelit Vedo motion sensors are disabled by default.
 - Restart Home Assistant
 
 ### How to find the hub serial?
